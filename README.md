@@ -1,9 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=720&lines=E+a%C3%AD%2C+Dev.+Vitor+aqui.+%F0%9F%91%8B;Head+of+Automation+%7C+Tech+Lead+%7C+Head+W3bsite;Startup+de+1+humano+%2B+muitos+agentes+de+IA;Isso+vai+ser+diferente." alt="Vitor Miguel" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=F97316&center=true&vCenter=true&width=720&lines=E+a%C3%AD%2C+Dev.+Vitor+aqui.+%F0%9F%91%8B;Builder+%26+Founder+%40+W3bots;Uma+equipe+de+IA+para+operar+e-commerce;Head+of+Automation+%7C+Tech+Lead+%7C+Head+W3bsite;Startup+de+1+humano+%2B+muitos+agentes+de+IA;Isso+vai+ser+diferente." alt="Vitor Miguel" />
 
 <br/>
 
+[![W3bots](https://img.shields.io/badge/W3bots-founder%20%26%20builder-F55900?style=for-the-badge&logo=robotframework&logoColor=white)](https://w3bots-landing-ten.vercel.app/)
 [![Site](https://img.shields.io/badge/vitor.w3bsite.com.br-minha%20vida%20fora%20do%20feed-F97316?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vitor.w3bsite.com.br)
 [![W3bsite](https://img.shields.io/badge/W3bsite-w3bsite.com.br-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://www.w3bsite.com.br)
 [![Grupo W3](https://img.shields.io/badge/Grupo%20W3-w3ecommerce.com.br-16A34A?style=for-the-badge&logo=shopify&logoColor=white)](https://www.w3ecommerce.com.br)
@@ -15,13 +16,34 @@
 
 ---
 
+## 🤖 W3bots — a startup que estou construindo
+
+Sou **builder e founder da [W3bots](https://w3bots-landing-ten.vercel.app/)**, uma startup de IA que monta **uma equipe de bots para operar e-commerce**. Em vez de um chat genérico, cada bot tem um papel fixo na operação da loja: você pede em uma conversa, recebe o relatório pronto e decide o próximo passo.
+
+| Bot | O que faz |
+|---|---|
+| 📈 **Analista de Ads** | Resume campanhas e destaca o que merece revisão |
+| 🏪 **Analista de Loja** | Organiza os indicadores da operação e aponta o que mudou |
+| 🗂️ **Catalogador** | Revisa as informações dos produtos e sinaliza lacunas no catálogo |
+| ✍️ **Anunciante** | Prepara rascunhos e sugere ajustes em anúncios para revisão |
+| 💬 **Atendente** | Acompanha o atendimento e prepara sugestões de resposta |
+
+- 🔌 **Conectado ao que a loja já usa:** Mercado Livre, Shopee, Shopify, Nuvemshop, Magazord, Meta Ads, Google Ads, GA4, Gmail e Google Sheets.
+- ✅ **Humano no controle:** o bot lê e sugere; mudança em loja real só acontece com aprovação, ação por ação.
+- 🧪 **Fase atual:** piloto com lojas brasileiras, validando cada integração antes de abrir.
+
+👉 **[Conheça a W3bots](https://w3bots-landing-ten.vercel.app/)**
+
+---
+
 ## 🧭 Sobre mim
 
 ```typescript
 const vitor = {
   nome: "Vitor Miguel Goedert da Luz",
   idade: 17, // nascido em 26/01/2009
-  cargo: ["Head of Automation", "Tech Lead", "Head W3bsite"],
+  cargo: ["Builder & Founder @ W3bots", "Head of Automation", "Tech Lead", "Head W3bsite"],
+  startup: "W3bots — uma equipe de bots de IA para operar e-commerce",
   onde: "Grupo W3 — e-commerce, lives e times comerciais",
   desde: "2+ anos criando sites, 4+ anos com IA",
   foco: ["IA aplicada a vendas", "automações", "SaaS multi-tenant"],
@@ -31,6 +53,7 @@ const vitor = {
 };
 ```
 
+- 🚀 **Founder da [W3bots](https://w3bots-landing-ten.vercel.app/).** Estou transformando o que aprendi operando lojas em uma equipe de bots que trabalha para qualquer e-commerce.
 - 🤖 **IA é a alavanca central.** Uso Claude, Codex e agentes orquestrados como parte do fluxo de trabalho diário, não como brinquedo.
 - 🛒 **Vivo no e-commerce brasileiro:** TikTok Shop, Shopify, marketplaces, lives, CRM e funil de leads.
 - ⚙️ **Gosto de infra que se cuida sozinha:** hooks, harness, watchdogs, validação determinística em vez de promessa.
