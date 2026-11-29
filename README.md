@@ -30,7 +30,7 @@ Sou **builder e founder da [W3bots](https://w3bots-landing-ten.vercel.app/)**, u
 
 - 🔌 **Conectado ao que a loja já usa:** Mercado Livre, Shopee, Shopify, Nuvemshop, Magazord, Meta Ads, Google Ads, GA4, Gmail e Google Sheets.
 - ✅ **Humano no controle:** o bot lê e sugere; mudança em loja real só acontece com aprovação, ação por ação.
-- 🧪 **Fase atual:** piloto com lojas brasileiras, validando cada integração antes de abrir.
+- 🧪 **Fase atual:** piloto, começando por leitura e sugestões; as integrações seguem em validação.
 
 👉 **[Conheça a W3bots](https://w3bots-landing-ten.vercel.app/)**
 
